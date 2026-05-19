@@ -44,3 +44,11 @@ ip a
 ## 3. Answers to questions
 
 ### 3.8 question 8
+
+### 3.9 question 9
+
+### 3.8 question 8
+
+### 3.8 question 8
+
+### 3.8 question 8
