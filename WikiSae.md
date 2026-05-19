@@ -31,11 +31,11 @@
 
 ### 2.2 Essential Commands Reference
 
-Here are the critical commands used throughout this project:
+Here are the most important commands used for this project:
 
 ```bash
-# Example: Restarting a service
-sudo systemctl restart docker
+# Example: to start the virtual network
+/mnt/netta/apps/vnet/nemu-vnet ncloud
 
 # Example: Checking network configuration
 ip a
@@ -43,12 +43,18 @@ ip a
 
 ## 3. Answers to questions
 
-### 3.8 question 8
+### 3.1 question 8
 
-### 3.9 question 9
+The sudo command allows you to execute a command with administrator rights; you must type sudo followed by the command to execute.
 
-### 3.8 question 8
+### 3.2 question 9
 
-### 3.8 question 8
+A /24 network is a network with a 24-bit network mask, meaning that the first 24 of the 32 bits designate the network portion.
 
-### 3.8 question 8
+### 3.3 question 13
+
+This address always refers to our own machine.
+
+### 3.4 question 
+
+### 3.5 question 
