@@ -25,8 +25,8 @@
 
 ### 2.1 Main Softwares
 
-* **Nextcloud:** An open-source self-hosted productivity platform that allows file storage and sharing.
-* **OnlyOffice:** An online office suite integrated with Nextcloud to enable real-time collaborative edition.
+* **Nextcloud:** An open-source platform for storing and sharing files.
+* **OnlyOffice:** An online office site integrated with Nextcloud to enable real-time collaborative editing.
 * **\[Other software\]:** \[Short description...\]
 
 ### 2.2 Essential Commands Reference
@@ -40,3 +40,7 @@ sudo systemctl restart docker
 # Example: Checking network configuration
 ip a
 ```
+
+## 3. Answers to questions
+
+### 3.8 question 8
