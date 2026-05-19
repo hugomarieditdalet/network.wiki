@@ -1,4 +1,4 @@
-# SAÉ Project: Network Infrastructure & Cloud Services Deployment
+# SAÉ Project: Installation of network services
 
 ## Table of Contents
 
@@ -16,8 +16,8 @@
 
 ## 1. Team Presentation
 
-* **Member 1: John Doe** - Role: Network Administrator. Brief description of skills/interests.
-* **Member 2: Jane Smith** - Role: System & Cloud Engineer. Brief description of skills/interests.
+* **Member 1: Swam Bouin** - Role: Network Administrator, enjoys mathematics and AI. Manages the wiki, server-side administration, and screenshots.
+* **Member 2: Hugo Marie Dit Dalet** - Role: Project administrator, loves programming, he takes care of the computer network part on this SAE.
 
 ---
 
