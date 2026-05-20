@@ -55,6 +55,6 @@ A /24 network is a network with a 24-bit network mask, meaning that the first 24
 
 This address always refers to our own machine.
 
-### 3.4 question 
+### 3.4 question
 
-### 3.5 question 
+### 3.5 question
