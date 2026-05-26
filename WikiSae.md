@@ -58,7 +58,11 @@ The sudo command allows you to execute a command with administrator rights; you 
 
 A /24 network is a network with a 24-bit network mask, meaning that the first 24 of the 32 bits designate the network portion.
 
-question 10
+### 3.3 question 10
+
+we can choose 192.168.1.0 to connect the switch between ncloud and office, and 192.168.2.0 to connect alice and bob.
+
+### 3.4 question 11
 
 eh0 rooter : 192.168.1.0
 
