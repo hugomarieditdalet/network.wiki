@@ -60,7 +60,11 @@ The sudo command allows you to execute a command with administrator rights; you 
 
 A /24 network is a network with a 24-bit network mask, meaning that the first 24 of the 32 bits designate the network portion.
 
-question 10
+### 3.3 question 10
+
+We can choose 192.168.1.0 for the switch between ncloud and office, and 192.168.2.0 for alice and bob.
+
+### 3.4 question 11
 
 eth0 rooter : 192.168.0.254
 
@@ -89,3 +93,5 @@ Pourquoi ne peut-on toujours pas faire communiquer ncloud et alice ?
 ### 3.7 question
 
 ### 3.8 question
+
+## 4. Conclusion and portfolio
