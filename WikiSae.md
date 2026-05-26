@@ -73,5 +73,3 @@ Pourquoi ne peut-on toujours pas faire communiquer ncloud et alice ?
 ### 3.7 question
 
 ### 3.8 question
-
-\[https://gitlab-ce.iut.u-bordeaux.fr/hmarieditdal/saereseau/-/wikis/WikiSae#21-main-softwares\]test
