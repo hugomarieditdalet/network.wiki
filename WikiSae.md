@@ -3,6 +3,8 @@ title: WikiSae
 ---
 # SAE Project: Installation of network services
 
+[[_TOC_]]
+
 ## Table of Contents
 
 * [1. Team Presentation](#1-team-presentation)
