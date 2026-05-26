@@ -1,4 +1,7 @@
-# SAÉ Project: Installation of network services
+---
+title: WikiSae
+---
+# SAE Project: Installation of network services
 
 ## Table of Contents
 
@@ -27,18 +30,22 @@
 
 * **Nextcloud:** An open-source platform for storing and sharing files.
 * **OnlyOffice:** An online office site integrated with Nextcloud to enable real-time collaborative editing.
-* **\[Other software\]:** \[Short description...\]
+* **GitLab:** A platform for hosting and managing web projects from start to finish
 
 ### 2.2 Essential Commands Reference
 
 Here are the most important commands used for this project:
 
 ```bash
-# Example: to start the virtual network
+# To start the virtual network
 /mnt/netta/apps/vnet/nemu-vnet ncloud
 
-# Example: Checking network configuration
+# Checking any ip
 ip a
+
+# To save the changes
+
+save()
 ```
 
 ## 3. Answers to questions
@@ -55,6 +62,16 @@ A /24 network is a network with a 24-bit network mask, meaning that the first 24
 
 This address always refers to our own machine.
 
-### 3.4 question
+### 3.4 question 17
+
+Pourquoi ne peut-on toujours pas faire communiquer ncloud et alice ?
 
 ### 3.5 question
+
+### 3.6 question
+
+### 3.7 question
+
+### 3.8 question
+
+\[\[\_TOC\_\]\]
