@@ -3,19 +3,7 @@ title: WikiSae
 ---
 # SAE Project: Installation of network services
 
-## Table of Contents
-
-* [1. Team Presentation](#1-team-presentation)
-* [2. Context & Software Overview](#2-context--software-overview)
-  * [2.1 Main Softwares](#21-main-softwares)
-  * [2.2 Essential Commands Reference](#22-essential-commands-reference)
-* [3. Network Architecture & Configuration](#3-network-architecture--configuration)
-* [4. Virtual Machines & Services Deployment](#4-virtual-machines--services-deployment)
-  * [4.1 Nextcloud & OnlyOffice Integration](#41-nextcloud--onlyoffice-integration)
-  * [4.2 Plugins and Additional Tools](#42-plugins-and-additional-tools)
-* [5. Portfolio & Conclusion](#5-portfolio--conclusion)
-
----
+[[_TOC_]]
 
 ## 1. Team Presentation
 
@@ -26,7 +14,7 @@ title: WikiSae
 
 ## 2. Context & Software Overview
 
-### 2.1 Main Softwares
+## 2.1 Main Softwares
 
 * **Nextcloud:** An open-source platform for storing and sharing files.
 * **OnlyOffice:** An online office site integrated with Nextcloud to enable real-time collaborative editing.
@@ -48,7 +36,11 @@ ip a
 save()
 ```
 
-## 3. Answers to questions
+3. Description and steps of the project
+
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+## 3. Answers to questions (à mettre dans un dossier à part)
 
 ### 3.1 question 8
 
@@ -58,11 +50,17 @@ The sudo command allows you to execute a command with administrator rights; you 
 
 A /24 network is a network with a 24-bit network mask, meaning that the first 24 of the 32 bits designate the network portion.
 
-### 3.3 question 13
+### 3.3 question 10
+
+we can choose 192.168.1.0 to connect the switch between nCloud and Office to the router and 192.168.2.0 to connect Alice and Bob.
+
+### 3.4 question 11
+
+### 3.5 question 13
 
 This address always refers to our own machine.
 
-### 3.4 question 17
+### 3.6 question 17
 
 Pourquoi ne peut-on toujours pas faire communiquer ncloud et alice ?
 
@@ -73,3 +71,5 @@ Pourquoi ne peut-on toujours pas faire communiquer ncloud et alice ?
 ### 3.7 question
 
 ### 3.8 question
+
+## 4. Conclusion and portfolio
