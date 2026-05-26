@@ -5,18 +5,6 @@ title: WikiSae
 
 [[_TOC_]]
 
-## Table of Contents
-
-* [1. Team Presentation](#1-team-presentation)
-* [2. Context & Software Overview](#2-context--software-overview)
-  * [2.1 Main Softwares](#21-main-softwares)
-  * [2.2 Essential Commands Reference](#22-essential-commands-reference)
-* [3. Network Architecture & Configuration](#3-network-architecture--configuration)
-* [4. Virtual Machines & Services Deployment](#4-virtual-machines--services-deployment)
-  * [4.1 Nextcloud & OnlyOffice Integration](#41-nextcloud--onlyoffice-integration)
-  * [4.2 Plugins and Additional Tools](#42-plugins-and-additional-tools)
-* [5. Portfolio & Conclusion](#5-portfolio--conclusion)
-
 ---
 
 ## 1. Team Presentation
