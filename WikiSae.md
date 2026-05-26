@@ -40,6 +40,8 @@ Here are the most important commands used for this project:
 # To start the virtual network
 /mnt/netta/apps/vnet/nemu-vnet ncloud
 
+
+
 # Checking any ip
 ip a
 
@@ -58,23 +60,19 @@ The sudo command allows you to execute a command with administrator rights; you 
 
 A /24 network is a network with a 24-bit network mask, meaning that the first 24 of the 32 bits designate the network portion.
 
-### 3.3 question 10
+question 10
 
-we can choose 192.168.1.0 to connect the switch between ncloud and office, and 192.168.2.0 to connect alice and bob.
+eth0 rooter : 192.168.0.254
 
-### 3.4 question 11
+eth0 ncloud : 192.168.0.1
 
-eh0 rooter : 192.168.1.0
+eth0 sur office : 192.168.0.2
 
-eth0 ncloud : 192.168.1.1
+eth1 sur router : 192.168.1.254
 
-eth0 sur office : 192.168.1.2
+eth0 sur alice : 192.168.1.1
 
-eth1 sur router : 192.168.2.0
-
-eth0 sur alice : 192.168.2.1
-
-eth0 sur bob : 192.168.2.2
+eth0 sur bob : 192.168.1.2
 
 ### 3.3 question 13
 
