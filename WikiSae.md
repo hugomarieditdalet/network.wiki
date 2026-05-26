@@ -73,5 +73,3 @@ Pourquoi ne peut-on toujours pas faire communiquer ncloud et alice ?
 ### 3.7 question
 
 ### 3.8 question
-
-\[\[\_TOC\_\]\]
