@@ -60,13 +60,13 @@ eth0 rooter : 192.168.0.254
 
 eth0 ncloud : 192.168.0.1
 
-eth0 sur office : 192.168.0.2
+eth0 on office : 192.168.0.2
 
-eth1 sur router : 192.168.1.254
+eth1 on router : 192.168.1.254
 
-eth0 sur alice : 192.168.1.1
+eth0 on alice : 192.168.1.1
 
-eth0 sur bob : 192.168.1.2
+eth0 on bob : 192.168.1.2
 
 ### 3.3 question 13
 
