@@ -22,7 +22,7 @@ title: WikiSae
 * **OnlyOffice:** An online office site integrated with Nextcloud to enable real-time collaborative editing.
 * **GitLab:** A platform for hosting and managing web projects from start to finish
 
-### 2.2 Essential Commands Reference
+### 2.2 Essential Commands Reference and screenshot
 
 Here are the most important commands used for this project:
 
@@ -30,15 +30,21 @@ Here are the most important commands used for this project:
 # To start the virtual network
 /mnt/netta/apps/vnet/nemu-vnet ncloud
 
-
-
-# Checking any ip
-ip a
-
 # To save the changes
-
 save()
+
+# To restore the last saved of the virtual network
+/mnt/netta/apps/vnet/nemu-restore $HOME/vnet/ncloud.tgz
+
+# To configure the ip and the mask of the interface
+ifconfig <iface> <@IP> netmask <netmask> 
+
+#
 ```
+
+Here are the screenshot of the most important step of the project:
+
+**<span dir=""></span>**
 
 ## 3. Answers to questions
 
@@ -68,20 +74,34 @@ eth0 on alice : 192.168.1.1
 
 eth0 on bob : 192.168.1.2
 
-### 3.3 question 13
+### 3.5 question 13
 
 This address always refers to our own machine.
 
-### 3.4 question 17
+### 3.6 question 17
 
-Pourquoi ne peut-on toujours pas faire communiquer ncloud et alice ?
+It didn't work because we didn't use Getway.
 
-### 3.5 question
+### 3.7 question 21
 
-### 3.6 question
+### 3.8 question 28 
 
-### 3.7 question
+### 3.9 question 29 
 
-### 3.8 question
+### 3.10 question 30
+
+### 3.11 question 31
+
+### 3.12 question 32
+
+### 3.13 question 43
+
+### 3.14 question 30
+
+### 3.15 question 30
+
+### 3.16 question 30
+
+### 3.17 question 30
 
 ## 4. Conclusion and portfolio
