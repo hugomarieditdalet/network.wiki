@@ -44,7 +44,13 @@ ifconfig <iface> <@IP> netmask <netmask>
 
 Here are the screenshot of the most important step of the project:
 
+Question 14)
+
 **<span dir=""></span>**
+
+Question 19)
+
+<span dir=""></span>
 
 ## 3. Answers to questions
 
@@ -80,13 +86,15 @@ This address always refers to our own machine.
 
 ### 3.6 question 17
 
-It didn't work because we didn't use Getway.
+It didn't work because we didn't use gateway.
 
 ### 3.7 question 21
 
-### 3.8 question 28 
+All gateways have disappeared, which means we can no longer ping other networks; all interface configuration has been removed.
 
-### 3.9 question 29 
+### 3.8 question 28
+
+### 3.9 question 29
 
 ### 3.10 question 30
 
