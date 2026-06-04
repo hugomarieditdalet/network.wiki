@@ -48,19 +48,19 @@ Question 14)![Dessin sans titre.png](uploads/19f0912cbe59f3082f0b0aef57964b6f/De
 
 Question 19)
 
-![Dessin sans titre\(1\).png](uploads/ab846be971e681d12a5cc7d9c996645c/Dessin_sans_titre_1_.png){width=737 height=552}
+![Dessin sans titre\(1\).png](uploads/ab846be971e681d12a5cc7d9c996645c/Dessin_sans_titre_1_.png){width="737" height="552"}
 
 Question 26)
 
-![Dessin sans titre\(3\).png](uploads/5ed6b00cbea3aacbfbbc83ff307e20e8/Dessin_sans_titre_3_.png){width=800 height=600}
+![Dessin sans titre\(3\).png](uploads/5ed6b00cbea3aacbfbbc83ff307e20e8/Dessin_sans_titre_3_.png){width="800" height="600"}
 
 Question 27)
 
-![Dessin sans titre\(1\).png](uploads/f61a260b8f0f7bf015c936a6cab85f63/Dessin_sans_titre_1_.png){width=800 height=600}
+![Dessin sans titre\(1\).png](uploads/f61a260b8f0f7bf015c936a6cab85f63/Dessin_sans_titre_1_.png){width="800" height="600"}
 
 Question 62)
 
-![Dessin sans titre\(1\).png](uploads/227da7f902fdbab73ca11f561daebd9b/Dessin_sans_titre_1_.png){width=800 height=600}
+![Dessin sans titre\(1\).png](uploads/227da7f902fdbab73ca11f561daebd9b/Dessin_sans_titre_1_.png){width="800" height="600"}
 
 ## 3. Answers to questions
 
@@ -104,22 +104,53 @@ All gateways have disappeared, which means we can no longer ping other networks;
 
 ### 3.8 question 28
 
+APT is the tool used for Debian and its derivatives to install, update, and remove software from online repositories, it manages dependencies, simplifying the system administration.
+
 ### 3.9 question 29
+
+Other Linux distributions use different package managers: Fedora and Red Hat use DNF, openSUSE uses Zypper and Arch Linux uses Pacman.
 
 ### 3.10 question 30
 
+The DNF and Zypper package managers use the rpm package format, while Pacman uses the PKG.TAR.ZST format.
+
 ### 3.11 question 31
+
+Yes, there are package managers for Windows. The best known are Winget, Chocolatey, and Scoop, which allow you to install, update, and remove software from the command line.
 
 ### 3.12 question 32
 
+Yes, macOS also has package managers. The most used are Homebrew, which is the most popular, as well as MacPorts and Fink, which allow you to easily install and manage software from the terminal.
+
 ### 3.13 question 43
 
-### 3.14 question 30
+HTTPS secures communication between a website and a browser using the TLS protocol. X.509 certificates are used to identify the website and are generally issued by recognized certificate authorities. A self-signed certificate is created by the server itself and is not  considered trustworthy.
 
-### 3.15 question 30
+### 3.14 question 46
 
-### 3.16 question 30
+The alert might be because the Nextcloud server's security certificate was created by itself, and not by a trusted device. And because of this, the browser can't confirm the website's identity and thinks the connection is not safe.
 
-### 3.17 question 30
+### 3.15 question 48
+
+Two-factor authentication and multi-factor authentication improve security by asking more than just a password. TOTP is a 2FA method where an app generates a code that changes every 30 seconds, like Google Authenticator.
+
+### 3.16 question 49
+
+Google Authenticator, Microsoft Authenticator, Authy and FreeOTP.
+
+### 3.17 question 56
+
+Have I Been Pwned is a website that allows you to check if an email address has been compromised and if there has been a data breach by searching hacking databases.
+
+### 3.18 question 72
+
+To install a plug-in on Nextcloud, log in with administrator, go to the app you want in the catalog, and click on Activate.
 
 ## 4. Conclusion and portfolio
+
+Ce que va notre portfolio :  
+
+* une partie **réseaux et sécurité** (HTTPS, certificats, MFA, etc.)
+* une partie **Linux et gestion système** (APT, gestionnaires de paquets…)
+* une partie **outils et pratiques** (Nextcloud, VPN, mots de passe, HaveIBeenPwned)
+* éventuellement des **captures d’écran + explications courtes** de ce que tu as fait
