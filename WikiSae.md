@@ -44,7 +44,7 @@ ifconfig <iface> <@IP> netmask <netmask>
 
 Here are the screenshot of the most important step of the project:
 
-Question 14)
+Question 14)![Dessin sans titre.png](uploads/19f0912cbe59f3082f0b0aef57964b6f/Dessin_sans_titre.png){width=800 height=600}
 
 Question 19)
 
@@ -113,3 +113,5 @@ All gateways have disappeared, which means we can no longer ping other networks;
 ### 3.17 question 30
 
 ## 4. Conclusion and portfolio
+
+![Dessin sans titre\(3\).png](uploads/1aefc7a1f4b3911b7cc4664a13779c75/Dessin_sans_titre_3_.png)
