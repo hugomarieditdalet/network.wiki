@@ -38,8 +38,6 @@ save()
 
 # To configure the ip and the mask of the interface
 ifconfig <iface> <@IP> netmask <netmask> 
-
-#
 ```
 
 Here are the screenshot of the most important step of the project:
@@ -48,7 +46,7 @@ Question 14)![Dessin sans titre.png](uploads/19f0912cbe59f3082f0b0aef57964b6f/De
 
 Question 19)
 
-![Dessin sans titre\(1\).png](uploads/ab846be971e681d12a5cc7d9c996645c/Dessin_sans_titre_1_.png){width="737" height="552"}
+![Dessin sans titre\(1\).png](uploads/ab846be971e681d12a5cc7d9c996645c/Dessin_sans_titre_1_.png){width=670 height=501}<span dir="">![Dessin sans titre\(1\).png](https://gitlab-ce.iut.u-bordeaux.fr/hmarieditdal/saereseau/-/wikis/uploads/ab846be971e681d12a5cc7d9c996645c/Dessin_sans_titre_1_.png){width="735" height="550"}</span>
 
 Question 26)
 
@@ -124,7 +122,7 @@ Yes, macOS also has package managers. The most used are Homebrew, which is the m
 
 ### 3.13 question 43
 
-HTTPS secures communication between a website and a browser using the TLS protocol. X.509 certificates are used to identify the website and are generally issued by recognized certificate authorities. A self-signed certificate is created by the server itself and is not  considered trustworthy.
+HTTPS secures communication between a website and a browser using the TLS protocol. X.509 certificates are used to identify the website and are generally issued by recognized certificate authorities. A self-signed certificate is created by the server itself and is not considered trustworthy.
 
 ### 3.14 question 46
 
@@ -148,9 +146,6 @@ To install a plug-in on Nextcloud, log in with administrator, go to the app you 
 
 ## 4. Conclusion and portfolio
 
-Ce que va notre portfolio :  
+In conclusion, we both enjoyed working on this project; we learned a lot about networks and virtual machines, such as IP addresses, HTTPS, 2FA, etc. We worked well together, helping each other throughout the project. We stayed on schedule, progressing by about ten questions per session on average. We tried to write the English wiki ourselves, using translation websites when we were unsure about vocabulary or phrasing.
 
-* une partie **réseaux et sécurité** (HTTPS, certificats, MFA, etc.)
-* une partie **Linux et gestion système** (APT, gestionnaires de paquets…)
-* une partie **outils et pratiques** (Nextcloud, VPN, mots de passe, HaveIBeenPwned)
-* éventuellement des **captures d’écran + explications courtes** de ce que tu as fait
+The portfolio includes screenshots, essential commands, participant profiles, a summary, answers to questions, and a conclusion. The work was completed on time within two weeks.
