@@ -52,6 +52,14 @@ Question 19)
 
 <span dir=""></span>
 
+Question 26)
+
+<span dir=""></span>
+
+Question 27)
+
+<span dir=""></span>
+
 ## 3. Answers to questions
 
 ### 3.1 question 8
