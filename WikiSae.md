@@ -46,19 +46,11 @@ Here are the screenshot of the most important step of the project:
 
 Question 14)
 
-**<span dir=""></span>**
-
 Question 19)
-
-<span dir=""></span>
 
 Question 26)
 
-<span dir=""></span>
-
 Question 27)
-
-<span dir=""></span>
 
 ## 3. Answers to questions
 
