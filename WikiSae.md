@@ -44,13 +44,23 @@ ifconfig <iface> <@IP> netmask <netmask>
 
 Here are the screenshot of the most important step of the project:
 
-Question 14)![Dessin sans titre.png](uploads/19f0912cbe59f3082f0b0aef57964b6f/Dessin_sans_titre.png){width=800 height=600}
+Question 14)![Dessin sans titre.png](uploads/19f0912cbe59f3082f0b0aef57964b6f/Dessin_sans_titre.png){width="800" height="600"}
 
 Question 19)
 
+![Dessin sans titre\(1\).png](uploads/ab846be971e681d12a5cc7d9c996645c/Dessin_sans_titre_1_.png){width=737 height=552}
+
 Question 26)
 
+![Dessin sans titre\(3\).png](uploads/5ed6b00cbea3aacbfbbc83ff307e20e8/Dessin_sans_titre_3_.png){width=800 height=600}
+
 Question 27)
+
+![Dessin sans titre\(1\).png](uploads/f61a260b8f0f7bf015c936a6cab85f63/Dessin_sans_titre_1_.png){width=800 height=600}
+
+Question 62)
+
+![Dessin sans titre\(1\).png](uploads/227da7f902fdbab73ca11f561daebd9b/Dessin_sans_titre_1_.png){width=800 height=600}
 
 ## 3. Answers to questions
 
@@ -113,5 +123,3 @@ All gateways have disappeared, which means we can no longer ping other networks;
 ### 3.17 question 30
 
 ## 4. Conclusion and portfolio
-
-![Dessin sans titre\(3\).png](uploads/1aefc7a1f4b3911b7cc4664a13779c75/Dessin_sans_titre_3_.png)
