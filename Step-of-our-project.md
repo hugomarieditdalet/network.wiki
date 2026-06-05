@@ -40,8 +40,37 @@ This example is for the router, but it is the same process for all computers. Th
 
 #### 2.1.1 Installation
 
-Now we installed the service nextCloud. First we install snap with apt with this command : apt update and apt install snapd. And then we installed nextCloud with this commande : snap install nextcloud. 
+In the  nextCloud computer, we installed the service nextCloud. First we install snap with apt with this command : apt update and apt install snapd. And then we installed nextCloud with this commande : snap install nextcloud.
 
-And when in our web browser and we tap "http://+ourip" we are connected in the service nextCloud, we create the admin compte "root" with a password.
+And when in our web browser and we tap "[http://+ourip](http://+ourip)" we are connected in the service nextCloud, we create the admin compte "root" with a password.
 
 #### 2.1.2 Security configuration
+
+Then we fix this problems :  
+
+*  The mimetypes with this command : snap run nextcloud.occ maintenance:repair --include-expensive
+* We replace the protocole http with the protocole https . 
+
+  This command permit to create a TLS Certificat and his private key :
+  * cd /var/snap/nextcloud/common/ 
+  * certgen -common-name \<ncloud_ip\> -host \<ncloud_ip\>
+
+  This command permit to activate the protocola http :  
+  * snap run nextcloud.enable-https custom -s public.crt private.key public.crt
+* We we activate multi-fact authentication in the settings. Now when we connect we have a double authentification
+
+\[image\]
+
+#### 2.1.3 general Configuration.
+
+We changed the settings to :  
+
+* Share files with other people with a link with password.
+* Reinforce the user password with password policy
+* Create a group User IUT
+* Creta the user ALice and Bob
+* Personalize the Alice and Bob profile
+
+### 2.2 OnlyOffice Service
+
+In the computer 
