@@ -3,6 +3,24 @@ title: Questions
 ---
 ## 3. Answers to questions
 
+# Questions / Réponses (FAQ)
+
+## Sommaire
+
+* [Question 1 : Comment installer le projet ?](#question-1--comment-installer-le-projet-)
+* [Question 2 : Où trouver les identifiants ?](#question-2--o%C3%B9-trouver-les-identifiants-)
+* [Retour à l'Accueil](#home)
+
+---
+
+## Question 1 : Comment installer le projet ?
+
+Il suffit de lancer la commande `npm install`.
+
+## Question 2 : Où trouver les identifiants ?
+
+Ils se trouvent dans le fichier `.env.example`.
+
 ### 3.1 question 8
 
 The sudo command allows you to execute a command with administrator rights; you must type sudo followed by the command to execute.
