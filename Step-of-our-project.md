@@ -40,63 +40,56 @@ This example is for the router, but it is the same process for all computers. Th
 
 #### 2.1.1 Installation
 
-In the nextCloud computer, we installed the service nextCloud. First we install snap with apt with this command : apt update and apt install snapd. And then we installed nextCloud with this commande : snap install nextcloud.
-
-And when in our web browser and we tap "[http://+ourip](http://+ourip)" we are connected in the service nextCloud, we create the admin compte "root" with a password.
+On the Nextcloud computer, we installed the Nextcloud service. First, we installed snap via apt with these commands: `apt update` and `apt install snapd`. Then, we installed Nextcloud with this command: `snap install nextcloud`. When we type `http://<our_IP>` into our web browser, we are connected to the Nextcloud service, where we created the admin account "root" with a password.
 
 #### 2.1.2 Security configuration
 
-Then we fix this problems :
+Then, we fixed the following problems:
 
-* The mimetypes with this command : snap run nextcloud.occ maintenance:repair --include-expensive
-* We replace the protocole http with the protocole https .
+We repaired the mimetypes with this command:\
+`snap run nextcloud.occ maintenance:repair --include-expensive`
 
-  This command permit to create a TLS Certificat and his private key :
-  * cd /var/snap/nextcloud/common/
-  * certgen -common-name \<ncloud_ip\> -host \<ncloud_ip\>
+We replaced the HTTP protocol with the HTTPS protocol. This command allows us to create a TLS certificate and its private key:
 
-  This command permit to activate the protocola http :
-  * snap run nextcloud.enable-https custom -s public.crt private.key public.crt
-* We we activate multi-fact authentication in the settings. Now when we connect we have a double authentification
+cd /var/snap/nextcloud/common/ certgen -common-name \<ncloud_ip\> -host \<ncloud_ip\>
+
+This command allows us to activate the HTTPS protocol:\
+`snap run nextcloud.enable-https custom -s public.crt private.key public.crt`
+
+We then activated multi-factor authentication in the settings. Now, when we log in, we have a double authentication process.
 
 \[image\]
 
-#### 2.1.3 general Configuration.
+#### 2.1.3 General Configuration
 
-We changed the settings to :
+We changed the settings to:
 
-* Share files with other people with a link with password.
-* Reinforce the user password with password policy
-* Create a group User IUT
-* Creta the user ALice and Bob
-* Personalize the Alice and Bob profile
+* Share files with other people via a link with a password.
+* Reinforce user passwords using a password policy.
+* Create a group named "User IUT".
+* Create the users Alice and Bob.
+* Personalize Alice's and Bob's profiles.
 
 ### 2.2 OnlyOffice Service
 
-In the computer Onlyoffice, we install Onlyoffice in the exact same way for NextCloud. We create the secret key with this command :  snap get onlyoffice-ds onlyoffice.jwt-secret , we activate the distance edition with this command : snap set onlyoffice-ds onlyoffice.use-unautorized-storage=true and we replace the protocole http with the protocole https. We can now open OpenOffice in our browser.
+On the OnlyOffice computer, we installed OnlyOffice in the exact same way as Nextcloud. We generated the secret key with this command: `snap get onlyoffice-ds onlyoffice.jwt-secret`. We activated remote editing with this command: `snap set onlyoffice-ds onlyoffice.use-unauthorized-storage=true` and we replaced the HTTP protocol with the HTTPS protocol. We can now open OnlyOffice in our browser.
 
 \[image\]
 
 ### 2.3 Nextcloud Plugins
 
-Thanks to the OnlyOffice Service configuration. We can use the plugin OnlyOffice in the NextCloud computer. For that we install the plugin OnlyOffice and we configure the settings with the OnlyOffice address. Like the picture :  
+Thanks to the OnlyOffice service configuration, we can use the OnlyOffice plugin on the Nextcloud computer. To do this, we installed the OnlyOffice plugin and configured the settings with the OnlyOffice address, as shown in the picture:
 
 \[image\]
 
-And now we can modify our files in the browser :  
+Now, we can modify our files directly in the browser.\
+We also installed other plugins:
 
-We install others plugins :  Splash to configure the connexion background 
-
-Passwords to manahe and share passwords.
-
-Secrets to share secrets
-
-Draw.io to edit a diagram
-
-Calendar to share event in a calendar 
-
-FormVox to share surveys
-
-Nextcloud talk to be able to talk with team
-
-Tasks to organise a project with task
+* **Splash:** To configure the connection background.
+* **Passwords:** To manage and share passwords.
+* **Secrets:** To share secrets.
+* **Draw.io:** To edit diagrams.
+* **Calendar:** To share events in a calendar.
+* **FormVox:** To share surveys.
+* **Nextcloud Talk:** To be able to chat with the team.
+* **Tasks:** To organize a project with tasks.
