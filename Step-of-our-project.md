@@ -12,4 +12,4 @@ Then, we created the local netwotk.
 
 For that, in a first time, we give to each computer an address IP and we give to the rooter two gateway IP for the two subnet.
 
-The network configuration is in [the Question 11](Quesions#question-11)
+The network configuration is in [the Question 11](Questions#question-11)
