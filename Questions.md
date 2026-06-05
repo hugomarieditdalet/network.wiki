@@ -3,6 +3,8 @@ title: Questions
 ---
 # Answers to questions
 
+[[_TOC_]]
+
 ### Question 8
 
 The sudo command allows you to execute a command with administrator rights; you must type sudo followed by the command to execute.
