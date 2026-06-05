@@ -45,3 +45,11 @@ ifconfig <iface> <@IP> netmask <netmask>
 In conclusion, we both enjoyed working on this project; we learned a lot about networks and virtual machines, such as IP addresses, HTTPS, 2FA, etc. We worked well together, helping each other throughout the project. We stayed on schedule, progressing by about ten questions per session on average. We tried to write the English wiki ourselves, using translation websites when we were unsure about vocabulary or phrasing.
 
 The portfolio includes screenshots, essential commands, participant profiles, a summary, answers to questions, and a conclusion. The work was completed on time within two weeks.
+
+Portfolio Hugo :  
+
+The project allowed me to become more familiar with networking. I encountered some difficulties with the network configuration, particularly with the computer addressing plan. I learned how to send information to computers on two different subnets using IP addresses and gateways.
+
+Portfolio Swam :  
+
+absent
