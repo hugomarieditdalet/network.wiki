@@ -63,6 +63,10 @@ Yes, there are package managers for Windows. The best known are Winget, Chocolat
 
 Yes, macOS also has package managers. The most used are Homebrew, which is the most popular, as well as MacPorts and Fink, which allow you to easily install and manage software from the terminal.
 
+### Quesion 41
+
+Mimetypes permit the web browser to know the type of a file, and then to show it correctly and avoid security breaches.
+
 ### Question 43
 
 HTTPS secures communication between a website and a browser using the TLS protocol. X.509 certificates are used to identify the website and are generally issued by recognized certificate authorities. A self-signed certificate is created by the server itself and is not considered trustworthy.
