@@ -81,21 +81,3 @@ Have I Been Pwned is a website that allows you to check if an email address has 
 ### 3.18 question 72
 
 To install a plug-in on Nextcloud, log in with administrator, go to the app you want in the catalog, and click on Activate.
-
-# Questions / Réponses (FAQ)
-
-## Sommaire
-
-* [Question 1 : Comment installer le projet ?](#question-1--comment-installer-le-projet-)
-* [Question 2 : Où trouver les identifiants ?](#question-2--o%C3%B9-trouver-les-identifiants-)
-* [Retour à l'Accueil](#home)
-
----
-
-## Question 1 : Comment installer le projet ?
-
-Il suffit de lancer la commande `npm install`.
-
-## Question 2 : Où trouver les identifiants ?
-
-Ils se trouvent dans le fichier `.env.example`.
