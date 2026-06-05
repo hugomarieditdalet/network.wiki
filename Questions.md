@@ -1,3 +1,6 @@
+---
+title: Questions
+---
 ## 3. Answers to questions
 
 ### 3.1 question 8
