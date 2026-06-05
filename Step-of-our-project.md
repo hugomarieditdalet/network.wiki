@@ -8,22 +8,40 @@ First, we need to create two users: Alice and Bob, on their own computers. We gi
 
 ### 1.2 Local network administration
 
-Then, we created the local network. To do this, first, we assigned an interface to each computer: eth0. We also gave the router two interfaces: eth0 and eth1 for the two subnets. The network configuration is detailed [in Question 11](Questions#question-11)
+#### 1.2.1 **network addressing plan**
+
+Then, we created the local network. To do this, first, we assigned an interface to each computer: eth0. We also gave the router two interfaces: eth0 and eth1 for the two subnets. The network configuration is detailed [in Question 11](/hmarieditdal/saereseau/-/wikis/Questions#question-11).
+
+#### 1.2.2 dynamic configuration
 
 At the beginning, we configured the computers using a dynamic configuration with the command `ifconfig <@IP> netmask` to configure the interface, and `ifconfig up` to activate the interface. For example, we have this interface for the router:
 
-![image1.png](uploads/65f3dd2a004b57aeb8a08857d6f23cb5/image1.png){width=512 height=500}
+![image1.png](uploads/65f3dd2a004b57aeb8a08857d6f23cb5/image1.png){width="512" height="500"}
 
 Now, two computers can communicate within the same subnet, but they cannot communicate across two different subnets. For the two subnets to communicate together, we first need to add the router gateway to each computer using this command: `route add default gw <@IP passerelle>`. Secondly, we need to configure the router so that it forwards packets not intended for it, using this command: `echo 1 > /proc/sys/net/ipv4/ip_forward`. The network is now functional. Each computer can ping any machine in the network. We can use traceroute to see the packet path.
 
-![image2.png](uploads/156eafb9d422e11bc49aa5777e0cef42/image2.png){width=512 height=81}
+![image2.png](uploads/156eafb9d422e11bc49aa5777e0cef42/image2.png){width="512" height="81"}
 
 And we can use route to see the theoretical path:
 
-![image4.png](uploads/a36327bbb3bac4b63ce4166d7817dad7/image4.png){width=512 height=81}
+![image4.png](uploads/a36327bbb3bac4b63ce4166d7817dad7/image4.png){width="512" height="81"}
+
+#### 1.2.3 static configuration
 
 The problem is that when we reboot each computer, the interfaces vanish and the network breaks. To fix this problem, we need to use a static configuration. The process is similar to the first configuration, except we do not use commands. We write all the information into the file `/etc/network/interfaces` on each machine, as shown in this picture:
 
-![image3.png](uploads/8ca62133182ea653f50a771a1e003327/image3.png){width=512 height=365}
+![image3.png](uploads/8ca62133182ea653f50a771a1e003327/image3.png){width="512" height="365"}
 
 This example is for the router, but it is the same process for all computers. The only differences are that a computer has just one interface and does not include the line: `up echo 1 > /proc/sys/net/ipv4/ip_forward`. When we are finished, we use the command `systemctl restart networking` to restart the network configuration. Now our network is functional and we can reboot all the machines. The network configuration is saved in a file.
+
+## 2. Server installation and configuration
+
+### 2.1 Nextcloud Service
+
+#### 2.1.1 Installation
+
+Now we installed the service nextCloud. First we install snap with apt with this command : apt update and apt install snapd. And then we installed nextCloud with this commande : snap install nextcloud. 
+
+And when in our web browser and we tap "http://+ourip" we are connected in the service nextCloud, we create the admin compte "root" with a password.
+
+#### 2.1.2 Security configuration
