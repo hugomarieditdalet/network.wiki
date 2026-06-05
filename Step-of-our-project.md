@@ -1,25 +1,29 @@
-# Step of our project
+# Steps of our project
 
-## 1 System and network configuration
+## 1. System and network configuration
 
 ### 1.1 User management
 
-In a first time we need to create two user : ALice and Bob, in her own computer. We give her the administrator rights with this command : usermod -aG sudo.
+First, we need to create two users: Alice and Bob, on their own computers. We give them administrator rights with this command: `usermod -aG sudo`.
 
 ### 1.2 Local network administration
 
-Then, we created the local netwotk.
+Then, we created the local network. To do this, first, we assigned an interface to each computer: eth0. We also gave the router two interfaces: eth0 and eth1 for the two subnets. The network configuration is detailed [in Question 11](Questions#question-11)
 
-For that, in a first time, we give to each computer an interface : eth0 and we give to the rooter two inerfaces : eth0 and eht1 for the two subnet.
+At the beginning, we configured the computers using a dynamic configuration with the command `ifconfig <@IP> netmask` to configure the interface, and `ifconfig up` to activate the interface. For example, we have this interface for the router:
 
-The network configuration is in [the Question 11](Questions#question-11)
+![image1.png](uploads/65f3dd2a004b57aeb8a08857d6f23cb5/image1.png){width=512 height=500}
 
-At the beguinning we configure the computer with the dynamic configuration with the command : ifconfig \<@IP\> netmask to configure the interface and ifconfig up to active the interface.
+Now, two computers can communicate within the same subnet, but they cannot communicate across two different subnets. For the two subnets to communicate together, we first need to add the router gateway to each computer using this command: `route add default gw <@IP passerelle>`. Secondly, we need to configure the router so that it forwards packets not intended for it, using this command: `echo 1 > /proc/sys/net/ipv4/ip_forward`. The network is now functional. Each computer can ping any machine in the network. We can use traceroute to see the packet path.
 
-For example we have this interface for the rooter
+![image2.png](uploads/156eafb9d422e11bc49aa5777e0cef42/image2.png){width=512 height=81}
 
-![image1.png](uploads/66d4334bb1483a7d1aac5d73d508f97d/image1.png){width=512 height=500}
+And we can use route to see the theoretical path:
 
-**Now two computer can communicate in the same subnet but he can't communicate with two different subnet.**
+![image4.png](uploads/a36327bbb3bac4b63ce4166d7817dad7/image4.png){width=512 height=81}
 
-**So that two subnet communicate together we need to in the first time add the rooter gatway to each computer with this command : "route add default gw \<@IP passerelle\>". In the seconde time we need to configure the rooter for he gives the packages not intended for him with this command : "echo 1 \> /proc/sys/net/ipv4/ip_forward."**
+The problem is that when we reboot each computer, the interfaces vanish and the network breaks. To fix this problem, we need to use a static configuration. The process is similar to the first configuration, except we do not use commands. We write all the information into the file `/etc/network/interfaces` on each machine, as shown in this picture:
+
+![image3.png](uploads/8ca62133182ea653f50a771a1e003327/image3.png){width=512 height=365}
+
+This example is for the router, but it is the same process for all computers. The only differences are that a computer has just one interface and does not include the line: `up echo 1 > /proc/sys/net/ipv4/ip_forward`. When we are finished, we use the command `systemctl restart networking` to restart the network configuration. Now our network is functional and we can reboot all the machines. The network configuration is saved in a file.
