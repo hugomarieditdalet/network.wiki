@@ -58,7 +58,7 @@ This command allows us to activate the HTTPS protocol:\
 
 We then activated multi-factor authentication in the settings. Now, when we log in, we have a double authentication process.
 
-![image5.png](uploads/88a514f59ce68b7d6ed568eccad15799/image5.png){width=512 height=262}
+![image5.png](uploads/88a514f59ce68b7d6ed568eccad15799/image5.png){width="512" height="262"}
 
 #### 2.1.3 General Configuration
 
@@ -74,52 +74,52 @@ We changed the settings to:
 
 On the OnlyOffice computer, we installed OnlyOffice in the exact same way as Nextcloud. We generated the secret key with this command: `snap get onlyoffice-ds onlyoffice.jwt-secret`. We activated remote editing with this command: `snap set onlyoffice-ds onlyoffice.use-unauthorized-storage=true` and we replaced the HTTP protocol with the HTTPS protocol. We can now open OnlyOffice in our browser.
 
-![image6.png](uploads/b94dc7210dc9d7d6b14846f40a210dc2/image6.png){width=328 height=190}
+![image6.png](uploads/b94dc7210dc9d7d6b14846f40a210dc2/image6.png){width="328" height="190"}
 
 ### 2.3 Nextcloud Plugins
 
 Thanks to the OnlyOffice service configuration, we can use the OnlyOffice plugin on the Nextcloud computer. To do this, we installed the OnlyOffice plugin and configured the settings with the OnlyOffice address, as shown in the picture:
 
-![image7.png](uploads/b1f85d2618b604be32c16c3c413b805f/image7.png){width=512 height=308}
+![image7.png](uploads/b1f85d2618b604be32c16c3c413b805f/image7.png){width="512" height="308"}
 
 Now, we can modify our files directly in the browser.
 
-![image8.png](uploads/8f19cd1b7e1f9c0dbf2d37be9ce45196/image8.png){width=342 height=216}
+![image8.png](uploads/8f19cd1b7e1f9c0dbf2d37be9ce45196/image8.png){width="342" height="216"}
 
 \
 We also installed other plugins:
 
 * **Splash:** To configure the connection background.
 
-  ![image9.png](uploads/8137de40ad325e43bf1a3c967ae06971/image9.png){width=236 height=149}
+  ![image9.png](uploads/8137de40ad325e43bf1a3c967ae06971/image9.png){width="236" height="149"}
 * **Passwords:** To manage and share passwords.
 
-  ![image10.png](uploads/d57638977579deaa5eb0d156aa737b7c/image10.png){width=243 height=135}
+  ![image10.png](uploads/d57638977579deaa5eb0d156aa737b7c/image10.png){width="243" height="135"}
 * **Secrets:** To share secrets.
 
-  ![image11.png](uploads/f2612afe9c919b5b23d2c58b71b7322a/image11.png){width=293 height=147}
+  ![image11.png](uploads/f2612afe9c919b5b23d2c58b71b7322a/image11.png){width="293" height="147"}
 * **Draw.io:** To edit diagrams.
 
-  ![image12.png](uploads/9439845a9d9ce1cb464ddd1802e825d6/image12.png){width=294 height=149}
+  ![image12.png](uploads/9439845a9d9ce1cb464ddd1802e825d6/image12.png){width="294" height="149"}
 * **Calendar:** To share events in a calendar.
 
-  ![image13.png](uploads/efde608bbf9aff7867b7e02cf26b6318/image13.png){width=298 height=152}
+  ![image13.png](uploads/efde608bbf9aff7867b7e02cf26b6318/image13.png){width="298" height="152"}
 * **FormVox:** To share surveys.
 
-  ![image14.png](uploads/9b124896c3a9b79e82862cb07b698ab3/image14.png){width=371 height=190}
+  ![image14.png](uploads/9b124896c3a9b79e82862cb07b698ab3/image14.png){width="371" height="190"}
 * **Nextcloud Talk:** To be able to chat with the team.
 
-  ![image15.png](uploads/a8736e03a8f8cc0a3be05c86cd649648/image15.png){width=371 height=190}
+  ![image15.png](uploads/a8736e03a8f8cc0a3be05c86cd649648/image15.png){width="371" height="190"}
 * **Tasks:** To organize a project with tasks.
 
-  ![image16.png](uploads/746acee2136ecddf8d129bfdd4b9a879/image16.png){width=373 height=190}
+  ![image16.png](uploads/746acee2136ecddf8d129bfdd4b9a879/image16.png){width="373" height="190"}
 
 ## 3. Client installation and configuration
 
 Now, we installed nextcloud-desktop via apt on Alice's and Bob's computers. After configuration, we have a folder that is connected to Nextcloud. We can now transfer files to Nextcloud.
 
-![image18.png](uploads/610696933fbb4300d5e2b191594ee1f0/image18.png){width=512 height=246}
+![image18.png](uploads/610696933fbb4300d5e2b191594ee1f0/image18.png){width="512" height="246"}
 
-![image19.png](uploads/3de79437530dec6be4d4403f73fb8256/image19.png){width=236 height=293}
+![image19.png](uploads/3de79437530dec6be4d4403f73fb8256/image19.png){width="236" height="293"}
 
-![image17.png](uploads/8089f6fc742a3fc95bb08357f8342284/image17.png){width=462 height=356}<span dir="">![image17.png](https://gitlab-ce.iut.u-bordeaux.fr/hmarieditdal/saereseau/-/wikis/uploads/8089f6fc742a3fc95bb08357f8342284/image17.png){width="319" height="246"}</span>
+![image17.png](uploads/8089f6fc742a3fc95bb08357f8342284/image17.png){width="462" height="356"}
