@@ -40,22 +40,22 @@ This example is for the router, but it is the same process for all computers. Th
 
 #### 2.1.1 Installation
 
-In the  nextCloud computer, we installed the service nextCloud. First we install snap with apt with this command : apt update and apt install snapd. And then we installed nextCloud with this commande : snap install nextcloud.
+In the nextCloud computer, we installed the service nextCloud. First we install snap with apt with this command : apt update and apt install snapd. And then we installed nextCloud with this commande : snap install nextcloud.
 
 And when in our web browser and we tap "[http://+ourip](http://+ourip)" we are connected in the service nextCloud, we create the admin compte "root" with a password.
 
 #### 2.1.2 Security configuration
 
-Then we fix this problems :  
+Then we fix this problems :
 
-*  The mimetypes with this command : snap run nextcloud.occ maintenance:repair --include-expensive
-* We replace the protocole http with the protocole https . 
+* The mimetypes with this command : snap run nextcloud.occ maintenance:repair --include-expensive
+* We replace the protocole http with the protocole https .
 
   This command permit to create a TLS Certificat and his private key :
-  * cd /var/snap/nextcloud/common/ 
+  * cd /var/snap/nextcloud/common/
   * certgen -common-name \<ncloud_ip\> -host \<ncloud_ip\>
 
-  This command permit to activate the protocola http :  
+  This command permit to activate the protocola http :
   * snap run nextcloud.enable-https custom -s public.crt private.key public.crt
 * We we activate multi-fact authentication in the settings. Now when we connect we have a double authentification
 
@@ -63,7 +63,7 @@ Then we fix this problems :
 
 #### 2.1.3 general Configuration.
 
-We changed the settings to :  
+We changed the settings to :
 
 * Share files with other people with a link with password.
 * Reinforce the user password with password policy
@@ -73,4 +73,30 @@ We changed the settings to :
 
 ### 2.2 OnlyOffice Service
 
-In the computer 
+In the computer Onlyoffice, we install Onlyoffice in the exact same way for NextCloud. We create the secret key with this command :  snap get onlyoffice-ds onlyoffice.jwt-secret , we activate the distance edition with this command : snap set onlyoffice-ds onlyoffice.use-unautorized-storage=true and we replace the protocole http with the protocole https. We can now open OpenOffice in our browser.
+
+\[image\]
+
+### 2.3 Nextcloud Plugins
+
+Thanks to the OnlyOffice Service configuration. We can use the plugin OnlyOffice in the NextCloud computer. For that we install the plugin OnlyOffice and we configure the settings with the OnlyOffice address. Like the picture :  
+
+\[image\]
+
+And now we can modify our files in the browser :  
+
+We install others plugins :  Splash to configure the connexion background 
+
+Passwords to manahe and share passwords.
+
+Secrets to share secrets
+
+Draw.io to edit a diagram
+
+Calendar to share event in a calendar 
+
+FormVox to share surveys
+
+Nextcloud talk to be able to talk with team
+
+Tasks to organise a project with task
