@@ -19,3 +19,7 @@ At the beguinning we configure the computer with the dynamic configuration with 
 For example we have this interface for the rooter
 
 **<span dir=""></span>**
+
+**Now two computer can communicate in the same subnet.** 
+
+**So that two subnet communicate together we need to in the first time add the rooter gatway to each computer  with this command : route add default gw \<@IP passerelle\>. In the seconde time we need to configure the rooter for he gives the packages not intended for him with this command echo 1 \> /proc/sys/net/ipv4/ip_forward.**
