@@ -10,6 +10,6 @@ In a first time we need to create two user : ALice and Bob, in her own computer.
 
 Then, we created the local netwotk.
 
-For that, in a first time, we give to each computer an address IP  and we give to the rooter two gateway IP for the two subnet.
+For that, in a first time, we give to each computer an address IP and we give to the rooter two gateway IP for the two subnet.
 
-The network configuration is in the 
+The network configuration is in the Quesion `[the Quesion](Qestions)`.
