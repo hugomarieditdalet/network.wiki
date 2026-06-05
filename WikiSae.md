@@ -40,7 +40,7 @@ save()
 ifconfig <iface> <@IP> netmask <netmask> 
 ```
 
-## 4. Conclusion and portfolio
+## 3. Conclusion and portfolio
 
 In conclusion, we both enjoyed working on this project; we learned a lot about networks and virtual machines, such as IP addresses, HTTPS, 2FA, etc. We worked well together, helping each other throughout the project. We stayed on schedule, progressing by about ten questions per session on average. We tried to write the English wiki ourselves, using translation websites when we were unsure about vocabulary or phrasing.
 
