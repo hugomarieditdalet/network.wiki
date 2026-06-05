@@ -1,5 +1,7 @@
 # Steps of our project
 
+[[_TOC_]]
+
 ## 1. System and network configuration
 
 ### 1.1 User management
